@@ -75,6 +75,7 @@ export const SPONSORS: Sponsor[] = [
   { name: "iFixit - Squire", tier: "Squire", logo: iFixitLogo, website: "https://www.ifixit.com/" },
   { name: "SendCutSend - Paladin", tier: "Paladin", logo: SendCutSendLogo, website: "https://sendcutsend.com/" },
   { name: "White Plains Hospital - Squire", tier: "Squire", logo: WPHLogo, website: "https://www.wphospital.org/" },
+  { name: "Cuono Engineering PLLC - Ally", tier: "Ally", logo: CuonoEngLogo, website: "https://www.cuonoengineering.com/" },
 ];
 
 export const DEFAULT_LOGO_SIZES: Record<string, string> = {
