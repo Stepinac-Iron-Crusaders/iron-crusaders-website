@@ -394,7 +394,7 @@ export default function Sponsors() {
                       }
             
                       to {
-                        transform: translateY(-50%);
+                        transform: translateY(-20%);
                       }
                     }
             
