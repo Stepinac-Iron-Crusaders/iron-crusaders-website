@@ -77,7 +77,7 @@ export const SPONSORS: Sponsor[] = [
   { name: "SendCutSend - Paladin", tier: "Paladin", logo: SendCutSendLogo, website: "https://sendcutsend.com/" },
   { name: "Teens Under Construction - Paladin", tier: "Paladin", logo: TUCLogo, website: "https://teensunderconstruction.com/" },
   { name: "White Plains Hospital - Squire", tier: "Squire", logo: WPHLogo, website: "https://www.wphospital.org/" },
-  { name: "Cuono Engineering PLLC - Ally", tier: "Ally", logo: CuonoEngLogo, website: "https://www.cuonoengineering.com/" },
+  { name: "Cuono Engineering PLLC - Ally", tier: "Ally", logo: CuonoEngLogo, website: "https://www.cuonoengineering.com/" }
 ];
 
 export const DEFAULT_LOGO_SIZES: Record<string, string> = {
