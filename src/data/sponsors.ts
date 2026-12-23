@@ -10,6 +10,7 @@ import SendCutSendLogo from "../assets/sendcutsend_logo.png";
 import iFixitLogo from "../assets/iFixit_logo.png";
 import WPHLogo from "../assets/WPH_logo.png";
 import CuonoEngLogo from "../assets/Cuono_Engineering_Logo.png";
+import TUCLogo from "..assets/TUC_Logo.png";
   
 export const TIERS = [
   {
@@ -74,6 +75,7 @@ export const TIERS = [
 export const SPONSORS: Sponsor[] = [
   { name: "iFixit - Squire", tier: "Squire", logo: iFixitLogo, website: "https://www.ifixit.com/" },
   { name: "SendCutSend - Paladin", tier: "Paladin", logo: SendCutSendLogo, website: "https://sendcutsend.com/" },
+  { name: "Teens Under Construction - Paladin", tier: "Paladin", logo: TUCLogo, website: "https://teensunderconstruction.com/" },
   { name: "White Plains Hospital - Squire", tier: "Squire", logo: WPHLogo, website: "https://www.wphospital.org/" },
   { name: "Cuono Engineering PLLC - Ally", tier: "Ally", logo: CuonoEngLogo, website: "https://www.cuonoengineering.com/" },
 ];
