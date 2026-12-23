@@ -10,7 +10,7 @@ import SendCutSendLogo from "../assets/sendcutsend_logo.png";
 import iFixitLogo from "../assets/iFixit_logo.png";
 import WPHLogo from "../assets/WPH_logo.png";
 import CuonoEngLogo from "../assets/Cuono_Engineering_Logo.png";
-import TUCLogo from "..assets/TUC_Logo.png";
+import TUCLogo from "../assets/TUC_Logo.png";
   
 export const TIERS = [
   {
